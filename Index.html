@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio Web - Landing Page de Alta Conversión</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Bloque 1: Barra de Urgencia (Top Bar) -->
+    <header class="top-bar">
+        <div class="top-bar-content">
+            <span class="alert-text">¡OFERTA DEL MES! DISEÑO WEB PROFESIONAL CON 50% DE DESCUENTO</span>
+            <div class="countdown-container">
+                <div class="time-box">
+                    <span id="hours" class="time-digit">02</span>
+                    <span class="time-label">HS</span>
+                </div>
+                <span class="time-separator">:</span>
+                <div class="time-box">
+                    <span id="minutes" class="time-digit">45</span>
+                    <span class="time-label">MIN</span>
+                </div>
+                <span class="time-separator">:</span>
+                <div class="time-box">
+                    <span id="seconds" class="time-digit">30</span>
+                    <span class="time-label">SEG</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Bloque 2: Sección Hero -->
+        <section class="hero">
+            <h1 class="hero-main-title">¡TRANSFORMA TU PRESENCIA DIGITAL HOY! DISEÑO WEB A MEDIDA A MITAD DE PRECIO</h1>
+            <div class="hero-grid">
+                <div class="video-container">
+                    <div class="placeholder-tag">[ <iframe width="560" height="315" src="https://www.youtube.com/embed/FNP6FgwtJhc?si=XHuUMTJQm6T38Tm3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> ]</div>
+                </div>
+                <div class="hero-text">
+                    <h2>Impulsa tus ventas con una web profesional y optimizada</h2>
+                    <p>Deja de perder clientes. Creamos sitios web modernos, rápidos y 100% adaptados a móviles que convierten visitantes en clientes fieles para tu negocio.</p>
+                    <a href="#optin" class="cta-button primary-cta">¡QUIERO MI DESCUENTO DEL 50%!</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bloque 3: Características y Beneficios -->
+        <section class="features">
+            <h2>¿POR QUÉ ELEGIR NUESTROS PAQUETES WEB?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="placeholder-tag">[ Ícono / Miniatura ]</div>
+                    <h3>Diseño 100% Responsivo</h3>
+                    <p>Tu página se verá impecable y funcionará a la perfección en celulares, tablets y computadoras.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="placeholder-tag">[ Ícono / Miniatura ]</div>
+                    <h3>Velocidad y SEO</h3>
+                    <p>Sitios optimizados para cargar en segundos y posicionarse de mejor manera en los motores de búsqueda.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="placeholder-tag">[ Ícono / Miniatura ]</div>
+                    <h3>Integración Directa</h3>
+                    <p>Conecta botones de WhatsApp y pasarelas de pago de forma rápida para empezar a vender de inmediato.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bloque 4: Prueba Social (Testimonios) -->
+        <section class="testimonials">
+            <h2>LO QUE OPINAN NUESTROS CLIENTES SATISFECHOS</h2>
+            <div class="testimonials-container">
+                <div class="testimonial-item">
+                    <p>"Desde que lanzaron mi web, mis ventas online aumentaron un 40%. ¡Excelente inversión y servicio rápido!"</p>
+                    <span class="client-name">- Carlos Ruiz</span>
+                </div>
+                <div class="testimonial-item">
+                    <p>"El diseño es impecable y el equipo me ayudó en todo momento. Mi negocio ahora se ve profesional y confiable."</p>
+                    <span class="client-name">- Ana Martínez</span>
+                </div>
+            </div>
+            <div class="whatsapp-cta-wrapper">
+                <a href="https://wa.me/70120554 " class="cta-button whatsapp-cta" target="_blank">¿DUDAS? HABLA CON UN ASESOR POR WHATSAPP</a>
+            </div>
+        </section>
+
+        <!-- Bloque 5: Sección de Captura -->
+        <section id="optin" class="optin-section">
+            <div class="optin-badge">🎁 REGALO ESPECIAL POR TIEMPO LIMITADO</div>
+            <h2>¿TU NEGOCIO SIGUE SIENDO INVISIBLE?</h2>
+            <p class="optin-subtitle">Nosotros diseñamos páginas web profesionales, rápidas y 100% adaptadas a celulares que transforman visitantes en clientes fieles para tu negocio.<br><br>⚡ ¡Promoción Especial del Mes! Contrata tu paquete web este mes y obtén un 50% de descuento sobre el precio total.</p>
+            
+            <form id="leadForm" action="https://formspree.io/f/xzdndqql" method="POST" class="lead-form">
+                <div class="form-group">
+                    <label for="fullName">NOMBRE COMPLETO</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Ej. Juan Pérez" required>
+                </div>
+                <div class="form-group">
+                    <label for="emailAddress">CORREO ELECTRÓNICO</label>
+                    <input type="email" id="emailAddress" name="email" placeholder="correo@ejemplo.com" required>
+                </div>
+                <button type="submit" class="cta-button submit-btn">
+                    <span class="btn-text">RECLAMAR ACCESO INMEDIATO</span>
+                    <span class="loader-spinner" style="display: none;"></span>
+                </button>
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Bloque 6: Footer Métrica -->
+    <footer class="main-footer">
+        <div class="footer-metrics">
+            <div class="logo-placeholder">
+                <span></span>
+            </div>
+            <div class="live-counter">
+                <span class="pulse-icon"></span>
+                <span id="viewerCount">48</span> personas están viendo esta página ahora
+            </div>
+        </div>
+        <p class="copyright">Todos los derechos reservados 2026</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
